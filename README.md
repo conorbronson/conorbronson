@@ -1,0 +1,79 @@
+<h1 align="center">Hey, I'm Conor 👋</h1>
+
+<p align="center">
+Host of <a href="https://chainofthought.show">Chain of Thought</a> · Head of Technical Ecosystem at <a href="https://www.modular.com/">Modular</a> · <a href="https://conorbronsdon.com/angel-investing">Angel Investor</a>
+<br/>
+<a href="https://github.com/conorbronsdon"><img src="https://img.shields.io/github/followers/conorbronsdon?label=Follow&style=social" alt="Follow" /></a>
+</p>
+
+---
+
+By day, leading technical ecosystem at [Modular](https://www.modular.com/), where we're building the [Mojo](https://github.com/modular/modular) programming language and [MAX](https://www.modular.com/max) inference platform. Before that, developer ecosystems at [Galileo](https://galileo.ai/) and [LinearB](https://linearb.io/), enterprise consulting at Microsoft, and a career in political organizing before any of it.
+
+- 🎙️ 50+ episodes of [Chain of Thought](https://chainofthought.show) shipped
+- 💰 [Angel investor](https://conorbronsdon.com/angel-investing) in AI infrastructure, dev tools, and robotics
+- 🎲 Avid Twilight Imperium and [Age of Empires II](https://github.com/conorbronsdon/aoe2-troop-calculator) player, former chess team nerd
+- 📫 Best way to reach me: [LinkedIn](https://www.linkedin.com/in/conorbronsdon/)
+
+### Chain of Thought
+
+[![Apple Podcasts](https://img.shields.io/badge/Apple_Podcasts-9933CC?style=for-the-badge&logo=apple-podcasts&logoColor=white)](https://podcasts.apple.com/us/podcast/chain-of-thought/id1776879655) [![Spotify](https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/show/4axe6uydH3PT0Fy1jemjFT) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ChainOfThoughtAI) [![RSS](https://img.shields.io/badge/RSS-FFA500?style=for-the-badge&logo=rss&logoColor=white)](https://feeds.transistor.fm/chain-of-thought)
+
+[Chain of Thought](https://chainofthought.show) is a podcast about AI infrastructure and the people building it. Guests include [Chip Huyen](https://open.spotify.com/episode/7ik0VRr6oYCmXJ3Cw6QgOW?si=x47GNV2ZQ5yLLGRFf4ed_g), [Logan Kilpatrick](https://open.spotify.com/episode/1gsmeCaUfWYFew50183Xwu?si=68sbzN9hRlKjgoa16vEXBQ) of [Google DeepMind](https://newsletter.chainofthought.show/p/chain-of-thought-the-future-of-ai), plus leaders and founders from [NVIDIA](https://open.spotify.com/episode/7ik0VRr6oYCmXJ3Cw6QgOW?si=x47GNV2ZQ5yLLGRFf4ed_g), [AMD](https://podcasts.apple.com/us/podcast/amds-challenge-to-nvidia-the-open-ecosystem-bet-anush/id1776879655?i=1000713415927), [Databricks](https://open.spotify.com/episode/2tze6azz5xH9J56xjB71Ad?si=NTGI-Tq_Q5mvCKhlR1sQDg), [Poolside](https://open.spotify.com/episode/7muPMLlojz3sH8yUPTCuSx?si=vH1UzAYgSlGP7nmsuRB7JA), [Liquid AI](https://open.spotify.com/episode/65L1cpC76bXLuxsQijF0TY?si=vxayGwPYTR-wI9J5OVeAIg), [Fireworks](https://open.spotify.com/episode/6oXxA5WTffIF6HkqvcLChc?si=igo3O1sTRQmrjTZG7cD6bA), [Vercel](https://open.spotify.com/episode/3XCbiQj4EtTT6pZBSrwL5N?si=K5ThcjN5SMe7ZKOzTqSTIA), and many others.
+
+#### Newsletter: 
+
+- [Block Cut 4,000 Jobs and Blamed AI. The Truth is More Complicated.](https://newsletter.chainofthought.show/p/block-cut-4000-jobs-and-blamed-ai)
+- [He Built an AI Coworker to Run 90% of his Day](https://newsletter.chainofthought.show/p/he-named-his-ai-coworker-marvin-it)
+- [What Atlassian's $1B DX Acquisition Means for the Developer Productivity Market](https://newsletter.chainofthought.show/p/what-dxs-1b-acquisition-means-for)
+- [The Rise of Tireless Digital Employees](https://newsletter.chainofthought.show/p/the-rise-of-tireless-digital-employees)
+- [2024 Is the Year GenAI Code Hits Adolescence](https://devinterrupted.substack.com/p/2024-is-the-year-genai-code-hits)
+- [The Problem with Perfectionism](https://newsletter.chainofthought.show/p/the-problem-with-perfectionism)
+
+### Open projects
+
+| | Repo | What it does | |
+|---|------|-------------|---|
+| 🔥 | [modular/modular](https://github.com/modular/modular) | Mojo language + MAX inference platform (maintainer + ecosystem lead) | [![Stars](https://img.shields.io/github/stars/modular/modular?style=social)](https://github.com/modular/modular) |
+| 📊 | [agent-leaderboard](https://github.com/rungalileo/agent-leaderboard) | Open framework for benchmarking LLM-based enterprise agents | [![Stars](https://img.shields.io/github/stars/rungalileo/agent-leaderboard?style=social)](https://github.com/rungalileo/agent-leaderboard) |
+| ✍️ | [avoid-ai-writing](https://github.com/conorbronsdon/avoid-ai-writing) | Claude Code & OpenClaw skill that audits and rewrites content to remove AI writing patterns | [![Stars](https://img.shields.io/github/stars/conorbronsdon/avoid-ai-writing?style=social)](https://github.com/conorbronsdon/avoid-ai-writing) |
+| 🛠️ | [claude-code-skills](https://github.com/conorbronsdon/claude-code-skills) | Session management, reconciliation, recovery, and skill scaffolding for Claude Code | [![Stars](https://img.shields.io/github/stars/conorbronsdon/claude-code-skills?style=social)](https://github.com/conorbronsdon/claude-code-skills) |
+| 🎯 | [ai-tools-for-creators](https://github.com/conorbronsdon/ai-tools-for-creators) | Curated AI skills, MCP servers, and workflow tools for creators | [![Stars](https://img.shields.io/github/stars/conorbronsdon/ai-tools-for-creators?style=social&cacheSeconds=3600)](https://github.com/conorbronsdon/ai-tools-for-creators) |
+| 📚 | [ai-learning-resources](https://github.com/conorbronsdon/ai-learning-resources) | Curated learning path from "what is AI?" to building with Claude Code | [![Stars](https://img.shields.io/github/stars/conorbronsdon/ai-learning-resources?style=social)](https://github.com/conorbronsdon/ai-learning-resources) |
+| 📰 | [substack-mcp](https://github.com/conorbronsdon/substack-mcp) | MCP server for Substack, read posts and manage drafts | [![Stars](https://img.shields.io/github/stars/conorbronsdon/substack-mcp?style=social)](https://github.com/conorbronsdon/substack-mcp) |
+| 📧 | [gws-mcp-server](https://github.com/conorbronsdon/gws-mcp-server) | MCP server exposing Google Workspace CLI as Model Context Protocol tools | [![Stars](https://img.shields.io/github/stars/conorbronsdon/gws-mcp-server?style=social)](https://github.com/conorbronsdon/gws-mcp-server) |
+| 🧩 | [claude-context-starter](https://github.com/conorbronsdon/claude-context-starter) | Personal context repo template for Claude Code | [![Stars](https://img.shields.io/github/stars/conorbronsdon/claude-context-starter?style=social)](https://github.com/conorbronsdon/claude-context-starter) |
+| 📊 | [cot-bench](https://github.com/conorbronsdon/cot-bench) | Lightweight open agent evals framework | [![Stars](https://img.shields.io/github/stars/conorbronsdon/cot-bench?style=social)](https://github.com/conorbronsdon/cot-bench) |
+| 🔄 | [wrekenfile-converter](https://github.com/conorbronsdon/wrekenfile-converter) | File format converter for Wreken spec ([Swytchcode](https://www.swytchcode.com)) | [![Stars](https://img.shields.io/github/stars/conorbronsdon/wrekenfile-converter?style=social)](https://github.com/conorbronsdon/wrekenfile-converter) |
+
+### Angel portfolio
+
+I write $1-10K checks into early-stage companies, mostly AI infrastructure and dev tools. [More on my thesis here.](https://conorbronsdon.com/angel-investing)
+
+| Feature Companies | What they do |
+|---------|-------------|
+| [Substack](https://substack.com) | The world's publishing platform |
+| [Zaapi](https://www.zaapi.com) | AI customer service for e-commerce |
+| [Iris](https://www.textiris.com) | Consumer AI assistant (YC F25) |
+| [DreamForge](https://www.dreamforge.ai) | AI game creation platform |
+| [Scam.ai](https://www.scam.ai) | Deepfake detection (Skydeck Batch 20) |
+| [Swytchcode](https://www.swytchcode.com) | Execution authority for API integrations |
+| [Shield](https://www.getshield.xyz) | B2B stablecoin payments & online banking |
+| [Haply Robotics](https://www.haply.co) | Industrial robotics and haptics |
+| [Trilobio](https://www.trilo.bio) | Lab automation robotics |
+| [Stride Soles](https://www.stridesoles.com) | DTC custom orthotics via AI scanning |
+| [Rad Intel](https://www.radintel.ai) | AI marketing platform |
+| [YC Orange Fund F25](https://www.ycombinator.com/) | Diversified YC batch fund |
+
+### How'd you start coding?
+
+My first time in a command line was part of a 2007 era high-school project refurbishing PCs for computer labs throughout Latin America, which rapidly evolved into making websites for old Runescape clans.
+
+<h3 align="center">Connect with me</h3>
+<p align="center">
+<a href="https://x.com/conorbronsdon" target="blank"><img align="center" src="https://cdn.simpleicons.org/x/white" alt="conorbronsdon" height="28" width="28" /></a>
+<a href="https://www.linkedin.com/in/conorbronsdon/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="conorbronsdon" height="30" width="40" /></a>
+<a href="https://www.youtube.com/@ChainOfThoughtAI" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="ChainOfThoughtAI" height="30" width="40" /></a>
+<a href="https://newsletter.chainofthought.show/" target="blank"><img align="center" src="https://cdn.simpleicons.org/substack/FF6719" alt="newsletter" height="28" width="28" /></a>
+<a href="https://buymeacoffee.com/conorbronsdon" target="blank"><img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="30" /></a>
+</p>
